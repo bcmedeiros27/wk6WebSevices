@@ -1,0 +1,51 @@
+C:\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.deps.json
+C:\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.runtimeconfig.json
+C:\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.dll
+C:\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Models.dll
+C:\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Models.pdb
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.csproj.AssemblyReference.cache
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.AssemblyInfoInputs.cache
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.AssemblyInfo.cs
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.csproj.CoreCompileInputs.cache
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persi.C0AA40FC.Up2Date
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.dll
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\refint\Bc.Persistance.dll
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.pdb
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.genruntimeconfig.cache
+C:\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\ref\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.deps.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.runtimeconfig.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Models.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Models.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.csproj.AssemblyReference.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.AssemblyInfoInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.AssemblyInfo.cs
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.csproj.CoreCompileInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persi.C0AA40FC.Up2Date
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\refint\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.genruntimeconfig.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\ref\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.deps.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.runtimeconfig.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Models.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\bin\Debug\net8.0\Bc.Models.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.csproj.AssemblyReference.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.AssemblyInfoInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.AssemblyInfo.cs
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.csproj.CoreCompileInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persi.C0AA40FC.Up2Date
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\refint\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\Bc.Persistance.genruntimeconfig.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\ClassLibrary1\obj\Debug\net8.0\ref\Bc.Persistance.dll

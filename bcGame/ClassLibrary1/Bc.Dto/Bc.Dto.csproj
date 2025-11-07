@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Bc.Models\Bc.Models.csproj" />
+    <ProjectReference Include="..\Bc.Repository\Bc.Repository.csproj" />
+    <ProjectReference Include="..\ClassLibrary1\Bc.Persistance.csproj" />
+  </ItemGroup>
+
+</Project>

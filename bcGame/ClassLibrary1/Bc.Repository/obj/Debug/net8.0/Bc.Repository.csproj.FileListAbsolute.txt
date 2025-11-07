@@ -1,0 +1,51 @@
+C:\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.deps.json
+C:\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.dll
+C:\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.pdb
+C:\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Models.dll
+C:\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Persistance.dll
+C:\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Models.pdb
+C:\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.csproj.AssemblyReference.cache
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.AssemblyInfoInputs.cache
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.AssemblyInfo.cs
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.csproj.CoreCompileInputs.cache
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repos.4BD1D319.Up2Date
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.dll
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\refint\Bc.Repository.dll
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.pdb
+C:\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\ref\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.deps.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Models.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Models.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.csproj.AssemblyReference.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.AssemblyInfoInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.AssemblyInfo.cs
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.csproj.CoreCompileInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repos.4BD1D319.Up2Date
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\refint\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\ref\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.deps.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Repository.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Models.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Models.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.csproj.AssemblyReference.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.AssemblyInfoInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.AssemblyInfo.cs
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.csproj.CoreCompileInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repos.4BD1D319.Up2Date
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\refint\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\Bc.Repository.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repository\obj\Debug\net8.0\ref\Bc.Repository.dll

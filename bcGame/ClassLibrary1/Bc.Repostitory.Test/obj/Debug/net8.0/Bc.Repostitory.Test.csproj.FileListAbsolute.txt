@@ -1,0 +1,276 @@
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.exe
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.deps.json
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.runtimeconfig.json
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.pdb
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Azure.Core.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Azure.Identity.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.ClientModel.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Memory.Data.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Text.Json.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\cs\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\de\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\es\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\fr\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\it\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ja\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ko\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\pl\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\pt-BR\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ru\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\tr\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\zh-Hans\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\zh-Hant\MSTest.TestFramework.resources.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Models.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Persistance.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repository.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.Extensions.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Models.pdb
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repository.pdb
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.Extensions.xml
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.csproj.AssemblyReference.cache
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.AssemblyInfoInputs.cache
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.AssemblyInfo.cs
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.csproj.CoreCompileInputs.cache
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repos.96347AC7.Up2Date
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\refint\Bc.Repostitory.Test.dll
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.pdb
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.genruntimeconfig.cache
+C:\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\ref\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.exe
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.deps.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.runtimeconfig.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\cs\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\de\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\es\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\fr\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\it\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ja\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ko\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\pl\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ru\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\tr\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Models.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.Extensions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Models.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repository.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.Extensions.xml
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.csproj.AssemblyReference.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.AssemblyInfoInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.AssemblyInfo.cs
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.csproj.CoreCompileInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repos.96347AC7.Up2Date
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\refint\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.genruntimeconfig.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\ref\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.exe
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.deps.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.runtimeconfig.json
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repostitory.Test.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\cs\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\de\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\es\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\fr\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\it\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ja\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ko\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\pl\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\pt-BR\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\ru\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\tr\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\zh-Hans\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\zh-Hant\MSTest.TestFramework.resources.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Models.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Persistance.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repository.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.Extensions.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Models.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Repository.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\Bc.Persistance.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\bin\Debug\net8.0\MSTest.TestFramework.Extensions.xml
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.csproj.AssemblyReference.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.AssemblyInfoInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.AssemblyInfo.cs
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.csproj.CoreCompileInputs.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repos.96347AC7.Up2Date
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\refint\Bc.Repostitory.Test.dll
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.pdb
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\Bc.Repostitory.Test.genruntimeconfig.cache
+C:\Users\008023796\OneDrive - New England Institute of Technology\Desktop\MyProjects\bcGame\ClassLibrary1\Bc.Repostitory.Test\obj\Debug\net8.0\ref\Bc.Repostitory.Test.dll
